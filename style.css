@@ -1,0 +1,76 @@
+
+        /* Custom Styles */
+        .gradient-bg {
+            background-image: url(photos/Banner.jpg);
+        }
+        .hero-section-bg {
+            background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('https://images.unsplash.com/photo-1555529771-835f59fc5efe');
+            background-size: cover;
+            background-position: center;
+        }
+        /* --- SVG Shape Divider Styles --- */
+.custom-shape-divider-bottom {
+    position: absolute;
+    bottom: -1px; /* Prevents a tiny gap */
+    left: 0;
+    width: 100%;
+    overflow: hidden;
+    line-height: 0;
+}
+
+.custom-shape-divider-bottom svg {
+    position: relative;
+    display: block;
+    width: calc(100% + 1.3px);
+    height: 80px; /* You can change the height of the curve here */
+}
+
+.custom-shape-divider-bottom .shape-fill {
+    /* THIS IS THE MOST IMPORTANT PART!
+      Make this color match the background of the *next* section.
+      Your "Features Section" has a class of bg-gray-50, which is #F9FAFB.
+    */
+    fill: #F9FAFB; 
+}
+        .text-shadow {
+            text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7);
+        }
+        .product-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+        .product-card {
+            transition: all 0.3s ease;
+        }
+        .cart-item:hover {
+            background-color: #f9fafb;
+        }
+        .discount-badge {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            background-color: #ef4444;
+            color: white;
+            padding: 2px 8px;
+            border-radius: 9999px;
+            font-size: 0.75rem;
+            font-weight: bold;
+        }
+        /* Smooth transitions for dropdown */
+        .dropdown-content {
+            transition: all 0.3s ease;
+            opacity: 0;
+            visibility: hidden;
+        }
+        .dropdown:hover .dropdown-content {
+            opacity: 1;
+            visibility: visible;
+        }
+        /* Hero section animation */
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        .hero-content {
+            animation: fadeIn 1s ease-out;
+        }

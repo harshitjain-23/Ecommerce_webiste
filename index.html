@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopNest - Modern E-commerce Platform</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gray-50">
+    <!-- Navigation Bar -->
+    <nav class="bg-white shadow-lg">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="flex justify-between items-center py-4">
+                <!-- Logo -->
+                <div class="flex items-center space-x-4">
+                    <img src="/photos/logo.png" alt="ShopNest Logo - Modern minimalist logo with shopping cart icon and bold typography" class="h-14" />
+                </div>
+                
+                <!-- Primary Nav -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#" class="text-gray-700 hover:text-purple-700 font-medium">Home</a>
+                    <div class="dropdown relative">
+                        <button class="text-gray-700 hover:text-purple-700 font-medium flex items-center">
+                            <span>Products</span>
+                            <i class="fas fa-chevron-down ml-1 text-xs"></i>
+                        </button>
+                        <div class="dropdown-content absolute left-0 mt-2 w-48 bg-white rounded-md shadow-lg py-1 z-20">
+                            <a href="#" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">Electronics</a>
+                            <a href="#" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">Clothing</a>
+                            <a href="#" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">Home & Garden</a>
+                            <a href="#" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">Books</a>
+                        </div>
+                    </div>
+                    <a href="#" class="text-gray-700 hover:text-purple-700 font-medium">Deals</a>
+                    <a href="#" class="text-gray-700 hover:text-purple-700 font-medium">About</a>
+                    <a href="#" class="text-gray-700 hover:text-purple-700 font-medium">Contact</a>
+                </div>
+                
+                <!-- Secondary Nav -->
+                <div class="flex items-center space-x-4">
+                    <button class="text-gray-700 hover:text-purple-700 p-2">
+                        <i class="fas fa-search"></i>
+                    </button>
+                    <button class="text-gray-700 hover:text-purple-700 p-2 relative" id="cart-button">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="absolute -top-1 -right-1 bg-purple-600 text-white text-xs rounded-full h-5 w-5 flex items-center justify-center" id="cart-count">0</span>
+                    </button>
+                    <button class="text-gray-700 hover:text-purple-700 p-2">
+                        <i class="fas fa-user"></i>
+                    </button>
+                    <button class="md:hidden text-gray-700 hover:text-purple-700 p-2" id="mobile-menu-button">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                </div>
+            </div>
+            
+            <!-- Mobile Menu -->
+            <div class="md:hidden hidden py-2" id="mobile-menu">
+                <a href="#" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">Home</a>
+                <a href="#" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">Products</a>
+                <a href="#" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">Deals</a>
+                <a href="#" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">About</a>
+                <a href="#" class="block px-4 py-2 text-gray-700 hover:bg-gray-100">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="gradient-bg text-white">
+        <section class="hero-section-bg text-white"></section>
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24">          
+                <div class="hero-content text-center">
+                    <h1 class="text-4xl md:text-5xl font-bold mb-6 text-shadow">New Collection Arrivals</h1>
+                    <p class="text-xl mb-8 max-w-2xl mx-auto text-shadow">Discover the latest trends with our exclusive products. Limited time offers available.</p>
+                    <div class="flex justify-center space-x-4">
+                        <a href="#" class="bg-white text-purple-700 px-6 py-3 rounded-full font-medium hover:bg-opacity-90 transition">Shop Now</a>
+                        <a href="#" class="border-2 border-white px-6 py-3 rounded-full font-medium hover:bg-white hover:text-purple-700 transition">Learn More</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </section>
+
+      <!-- Features Section -->
+<section class="py-16 bg-gray-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-12">
+            <h2 class="text-3xl font-bold text-gray-900 mb-4">Why Choose ShopNest?</h2>
+            <p class="text-lg text-gray-600 max-w-2xl mx-auto">
+                We're committed to providing you with the best shopping experience possible.
+            </p>
+        </div>
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+            <!-- Feature 1: Free Shipping -->
+            <div class="text-center p-6 bg-white rounded-xl shadow-sm hover:shadow-md transition-shadow">
+                <div class="w-16 h-16 bg-purple-100 text-purple-600 rounded-full flex items-center justify-center mx-auto mb-4">
+                    <i class="fas fa-truck text-2xl"></i>
+                </div>
+                <h3 class="text-xl font-semibold text-gray-900 mb-2">Free Shipping</h3>
+                <p class="text-gray-600">Free shipping on orders over ₹499. Fast delivery worldwide.</p>
+            </div>
+            
+            <!-- Feature 2: Secure Payment -->
+            <div class="text-center p-6 bg-white rounded-xl shadow-sm hover:shadow-md transition-shadow">
+                <div class="w-16 h-16 bg-purple-100 text-purple-600 rounded-full flex items-center justify-center mx-auto mb-4">
+                    <i class="fas fa-shield-alt text-2xl"></i>
+                </div>
+                <h3 class="text-xl font-semibold text-gray-900 mb-2">Secure Payment</h3>
+                <p class="text-gray-600">Your payment information is always safe and secure.</p>
+            </div>
+            
+            <!-- Feature 3: 24/7 Support -->
+            <div class="text-center p-6 bg-white rounded-xl shadow-sm hover:shadow-md transition-shadow">
+                <div class="w-16 h-16 bg-purple-100 text-purple-600 rounded-full flex items-center justify-center mx-auto mb-4">
+                    <i class="fas fa-headphones-alt text-2xl"></i>
+                </div>
+                <h3 class="text-xl font-semibold text-gray-900 mb-2">24/7 Support</h3>
+                <p class="text-gray-600">Get help whenever you need it with our round-the-clock support.</p>
+            </div>
+            
+            <!-- Feature 4: Easy Returns -->
+            <div class="text-center p-6 bg-white rounded-xl shadow-sm hover:shadow-md transition-shadow">
+                <div class="w-16 h-16 bg-purple-100 text-purple-600 rounded-full flex items-center justify-center mx-auto mb-4">
+                    <i class="fas fa-undo text-2xl"></i>
+                </div>
+                <h3 class="text-xl font-semibold text-gray-900 mb-2">Easy Returns</h3>
+                <p class="text-gray-600">30-day return policy. Shop with confidence.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <!-- Featured Categories -->
+    <section class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-bold text-center mb-12">Shop by Category</h2>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+                <div class="category-card bg-gray-50 rounded-lg overflow-hidden shadow-sm cursor-pointer hover:shadow-md transition">
+                    <img src="/photos/electronics.png" alt="Modern electronics collection with smartphones, laptops and headphones arranged neatly" class="w-full h-48 object-cover" />
+                    <div class="p-4 text-center">
+                        <h3 class="font-semibold text-lg">Electronics</h3>
+                        <p class="text-gray-600 text-sm mt-1">Latest Gadgets</p>
+                    </div>
+                </div>
+                <div class="category-card bg-gray-50 rounded-lg overflow-hidden shadow-sm cursor-pointer hover:shadow-md transition">
+                    <img src="/photos/Fashion.jpg" alt="Trendy clothing collection displayed on mannequins with racks of stylish apparel in the background" class="w-full h-48 object-cover" />
+                    <div class="p-4 text-center">
+                        <h3 class="font-semibold text-lg">Fashion</h3>
+                        <p class="text-gray-600 text-sm mt-1">Stylish Outfits</p>
+                    </div>
+                </div>
+                <div class="category-card bg-gray-50 rounded-lg overflow-hidden shadow-sm cursor-pointer hover:shadow-md transition">
+                    <img src="/photos/homedecom.jpg" alt="Cozy home decor scene with furniture, plants and decorative items arranged beautifully" class="w-full h-48 object-cover" />
+                    <div class="p-4 text-center">
+                        <h3 class="font-semibold text-lg">Home</h3>
+                        <p class="text-gray-600 text-sm mt-1">Comfort Living</p>
+                    </div>
+                </div>
+                <div class="category-card bg-gray-50 rounded-lg overflow-hidden shadow-sm cursor-pointer hover:shadow-md transition">
+                    <img src="/photos/Fitness.jpg" alt="Modern fitness equipment with weights, yoga mats and activewear arranged in a bright space" class="w-full h-48 object-cover" />
+                    <div class="p-4 text-center">
+                        <h3 class="font-semibold text-lg">Fitness</h3>
+                        <p class="text-gray-600 text-sm mt-1">Health & Wellness</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section class="py-16 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center mb-12">
+                <h2 class="text-3xl font-bold">Featured Products</h2>
+                <a href="#" class="text-purple-700 hover:underline font-medium">View All</a>
+            </div>
+            
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Product 1 -->
+                <div class="product-card bg-white rounded-lg overflow-hidden shadow-sm">
+                    <div class="relative">
+                        <img src="/photos/Headphones.jpg" alt="Premium wireless headphones with sleek matte finish and adjustable headband" class="w-full h-64 object-cover" />
+                        <span class="discount-badge">Save 20%</span>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-semibold text-lg mb-1">Wireless Headphones</h3>
+                        <p class="text-gray-500 text-sm mb-2">Premium Sound Quality</p>
+                        <div class="flex justify-between items-center mt-3">
+                            <div>
+                                <span class="text-purple-700 font-bold">&#8377; 6,999</span>
+                                <span class="text-gray-400 text-sm line-through ml-2">&#8377; 5,599</span>
+                            </div>
+                            <button class="add-to-cart text-white bg-purple-700 hover:bg-purple-800 px-3 py-1 rounded-full" data-id="1">
+                                <i class="fas fa-cart-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product 2 -->
+                <div class="product-card bg-white rounded-lg overflow-hidden shadow-sm">
+                    <div class="relative">
+                        <img src="/photos/Smartwatch.jpg" alt="Modern smartwatch with customizable watchface and sleek metal band" class="w-full h-64 object-cover" />
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-semibold text-lg mb-1">Smart Watch Pro</h3>
+                        <p class="text-gray-500 text-sm mb-2">Health Tracker</p>
+                        <div class="flex justify-between items-center mt-3">
+                            <div>
+                                <span class="text-purple-700 font-bold">&#8377; 7,499 </span>
+                            </div>
+                            <button class="add-to-cart text-white bg-purple-700 hover:bg-purple-800 px-3 py-1 rounded-full" data-id="2">
+                                <i class="fas fa-cart-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product 3 -->
+                <div class="product-card bg-white rounded-lg overflow-hidden shadow-sm">
+                    <div class="relative">
+                        <img src="/photos/Laptop.jpg" alt="Ultra-slim touchscreen laptop with keyboard and mouse accessories on a wooden desk" class="w-full h-64 object-cover" />
+                        <span class="discount-badge">Save 15%</span>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-semibold text-lg mb-1">Ultrabook Laptop</h3>
+                        <p class="text-gray-500 text-sm mb-2">Light & Powerful</p>
+                        <div class="flex justify-between items-center mt-3">
+                            <div>
+                                <span class="text-purple-700 font-bold">&#8377; 80,000</span>
+                                <span class="text-gray-400 text-sm line-through ml-2">&#8377; 69,999</span>
+                            </div>
+                            <button class="add-to-cart text-white bg-purple-700 hover:bg-purple-800 px-3 py-1 rounded-full" data-id="3">
+                                <i class="fas fa-cart-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product 4 -->
+                <div class="product-card bg-white rounded-lg overflow-hidden shadow-sm">
+                    <div class="relative">
+                        <img src="/photos/dslr.jpg" alt="Professional DSLR camera with attached lens on a tripod, photography accessories arranged around" class="w-full h-64 object-cover" />
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-semibold text-lg mb-1">DSLR Camera</h3>
+                        <p class="text-gray-500 text-sm mb-2">4K Video</p>
+                        <div class="flex justify-between items-center mt-3">
+                            <div>
+                                <span class="text-purple-700 font-bold">&#8377; 99,999</span>
+                            </div>
+                            <button class="add-to-cart text-white bg-purple-700 hover:bg-purple-800 px-3 py-1 rounded-full" data-id="4">
+                                <i class="fas fa-cart-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Special Offer Banner -->
+    <section class="py-12 bg-gradient-to-r from-purple-600 to-indigo-700 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="mb-6 md:mb-0">
+                    <h2 class="text-2xl md:text-3xl font-bold mb-2">Summer Sale</h2>
+                    <p class="text-lg">Up to 50% off selected items</p>
+                </div>
+                <div>
+                    <a href="#" class="bg-white text-purple-700 px-8 py-3 rounded-full font-medium hover:bg-opacity-90 transition inline-block">Shop the Sale</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-bold text-center mb-12">What Our Customers Say</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-gray-50 p-6 rounded-lg">
+                    <div class="flex items-center mb-4">
+                        <img src="https://placehold.co/60x60" alt="Portrait of happy middle-aged female customer smiling directly at camera" class="w-12 h-12 rounded-full mr-4" />
+                        <div>
+                            <h4 class="font-semibold">Sidra Amreen</h4>
+                            <div class="flex text-yellow-400">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-gray-700">"The delivery was super fast and the product quality exceeded my expectations. Will definitely shop here again!"</p>
+                </div>
+                <div class="bg-gray-50 p-6 rounded-lg">
+                    <div class="flex items-center mb-4">
+                        <img src="https://placehold.co/60x60" alt="Portrait of young male customer with glasses smiling confidently" class="w-12 h-12 rounded-full mr-4" />
+                        <div>
+                            <h4 class="font-semibold">Ronak Khatri</h4>
+                            <div class="flex text-yellow-400">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-gray-700">"Excellent customer service. They helped me choose the perfect gift for my wife's birthday."</p>
+                </div>
+                <div class="bg-gray-50 p-6 rounded-lg">
+                    <div class="flex items-center mb-4">
+                        <img src="https://placehold.co/60x60" alt="Portrait of senior customer with gray hair smiling warmly" class="w-12 h-12 rounded-full mr-4" />
+                        <div>
+                            <h4 class="font-semibold">Varun Kaushik</h4>
+                            <div class="flex text-yellow-400">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-gray-700">"I've been shopping here for years and they never disappoint. Always the best prices and quality."</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="py-16 bg-gray-50">
+        <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-3xl font-bold mb-4">Subscribe to Our Newsletter</h2>
+            <p class="text-gray-600 mb-8">Stay updated with our latest products and exclusive offers.</p>
+            <form class="flex flex-col sm:flex-row gap-4">
+                <input type="email" placeholder="Enter your email" class="flex-grow px-4 py-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-purple-500" required />
+                <button type="submit" class="bg-purple-700 text-white px-6 py-3 rounded-lg font-medium hover:bg-purple-800 transition whitespace-nowrap">Subscribe</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Shopping Cart Modal -->
+    <div class="fixed inset-0 bg-black bg-opacity-50 z-50 hidden" id="cart-modal">
+        <div class="absolute right-0 top-0 h-full w-full sm:w-96 bg-white shadow-xl overflow-y-auto">
+            <div class="p-6">
+                <div class="flex justify-between items-center mb-6">
+                    <h3 class="text-xl font-bold">Your Cart</h3>
+                    <button id="close-cart" class="text-gray-500 hover:text-gray-700">
+                        <i class="fas fa-times"></i>
+                    </button>
+                </div>
+                
+                <div class="divide-y divide-gray-200" id="cart-items">
+                    <!-- Cart items will be added here dynamically -->
+                    <p class="text-center py-8 text-gray-500" id="empty-cart-message">Your cart is empty</p>
+                </div>
+                
+                <div class="border-t border-gray-200 mt-4 pt-4 hidden" id="cart-summary">
+                    <div class="flex justify-between mb-2">
+                        <span>Subtotal:</span>
+                        <span class="font-medium" id="cart-subtotal">$0.00</span>
+                    </div>
+                    <div class="flex justify-between mb-4">
+                        <span>Shipping:</span>
+                        <span class="font-medium">Free</span>
+                    </div>
+                    <div class="flex justify-between text-lg font-bold">
+                        <span>Total:</span>
+                        <span id="cart-total">$0.00</span>
+                    </div>
+                    <a href="#" class="block mt-6 bg-purple-700 text-white text-center py-3 rounded-lg font-medium hover:bg-purple-800 transition">Checkout</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white pt-12 pb-6">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <img src="/photos/logo.png" alt="ShopNest Logo - White version of the main logo on dark background" class="h-10 mb-4" />
+                    <p class="text-gray-400">Your one-stop shop for all your needs. Quality products with fast delivery.</p>
+                    <div class="flex space-x-4 mt-4">
+                        <a href="#" class="text-gray-400 hover:text-white"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h3 class="font-bold text-lg mb-4">Quick Links</h3>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#" class="hover:text-white">Home</a></li>
+                        <li><a href="#" class="hover:text-white">About Us</a></li>
+                        <li><a href="#" class="hover:text-white">Products</a></li>
+                        <li><a href="#" class="hover:text-white">Contact</a></li>
+                        <li><a href="#" class="hover:text-white">FAQ</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="font-bold text-lg mb-4">Customer Service</h3>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#" class="hover:text-white">My Account</a></li>
+                        <li><a href="#" class="hover:text-white">Order Tracking</a></li>
+                        <li><a href="#" class="hover:text-white">Wishlist</a></li>
+                        <li><a href="#" class="hover:text-white">Privacy Policy</a></li>
+                        <li><a href="#" class="hover:text-white">Terms & Conditions</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="font-bold text-lg mb-4">Contact Us</h3>
+                    <ul class="space-y-2 text-gray-400">
+                        <li class="flex items-start">
+                            <i class="fas fa-map-marker-alt mt-1 mr-2"></i>
+                            <span>Unity One Rohini, New Delhi, 110089 </span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-phone-alt mr-2"></i>
+                            <span>+91 9876543210 </span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-envelope mr-2"></i>
+                            <span>support@shopnest.com</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 mt-8 pt-6 text-center text-gray-400">
+                <p>© 2025 ShopNest. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
